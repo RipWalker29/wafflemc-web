@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="WafflesMP: tu próxima aventura de Minecraft empieza aquí. Conoce la comunidad y únete al servidor."
+    />
+    <meta name="theme-color" content="#17130f" />
+    <title>WafflesMP — Una aventura recién hecha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="WafflesMP, inicio">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>waffles<span class="brand-light">mp</span></span>
+      </a>
+      <nav class="navigation" aria-label="Navegación principal">
+        <a href="#aventura">La aventura</a>
+        <a href="#comunidad">Comunidad</a>
+        <a class="nav-cta" href="#unete">Jugar ahora <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> TU PRÓXIMA AVENTURA TE ESPERA</div>
+          <h1>Un mundo<br />hecho <span class="text-accent">para ti.</span></h1>
+          <p class="hero-description">
+            Construye a tu manera, explora sin prisa y encuentra tu lugar en una comunidad que siempre tiene sitio para uno más.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#unete">Entra a jugar <span aria-hidden="true">→</span></a>
+            <a class="button button-quiet" href="#aventura">Conoce WafflesMP <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-avatars" aria-hidden="true"><i>W</i><i>+</i><i>♡</i></span>
+            <span>Una comunidad, miles de historias.</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustración decorativa de un waffle dorado">
+          <div class="art-glow"></div>
+          <div class="art-caption"><span>RECETA DE LA CASA</span><span>✳ 100% AVENTURA</span></div>
+          <div class="waffle" aria-hidden="true">
+            <div class="waffle-grid"></div>
+            <span class="waffle-butter">✦</span>
+          </div>
+          <span class="spark spark-one" aria-hidden="true">✳</span>
+          <span class="spark spark-two" aria-hidden="true">✦</span>
+          <span class="spark spark-three" aria-hidden="true">✧</span>
+          <div class="art-sticker"><span>HECHO CON</span><strong>♡</strong><span>BUEN ROLLO</span></div>
+        </div>
+        <a class="scroll-hint" href="#aventura"><span></span> DESLIZA PARA DESCUBRIR</a>
+      </section>
+
+      <section class="intro section-wrap" id="aventura">
+        <div class="section-label"><span>01</span> BIENVENIDO A CASA</div>
+        <div class="intro-content">
+          <h2>Más que un servidor.<br /><span class="text-muted">Tu próximo lugar favorito.</span></h2>
+          <p>
+            WafflesMP es un mundo para jugar a tu ritmo, crear algo propio y compartir la aventura con gente genial. Ponte cómodo: ya eres parte.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">⌂</span>
+            <span class="feature-number">01 / TU ESPACIO</span>
+            <h3>Construye sin límites</h3>
+            <p>Un rincón para tus ideas, tus proyectos y todo lo que quieras llamar hogar.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon feature-icon-sun" aria-hidden="true">✳</span>
+            <span class="feature-number">02 / BUENA GENTE</span>
+            <h3>Juega en comunidad</h3>
+            <p>Conoce a otros jugadores, comparte recursos y crea recuerdos en equipo.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon feature-icon-heart" aria-hidden="true">♡</span>
+            <span class="feature-number">03 / A TU MANERA</span>
+            <h3>Tu aventura, tus reglas</h3>
+            <p>Explora, construye o simplemente pasa el rato. Aquí no hay prisa.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="join-section" id="unete">
+        <div class="join-inner">
+          <div class="section-label"><span>02</span> ¿LISTO PARA ENTRAR?</div>
+          <h2>La aventura sabe<br />mejor <span class="text-accent">en compañía.</span></h2>
+          <p class="join-description">Prepara Minecraft, copia la dirección y nos vemos dentro.</p>
+          <div class="server-card">
+            <div class="server-info">
+              <span class="server-label"><span class="status-dot"></span> DIRECCIÓN DEL SERVIDOR</span>
+              <strong id="server-address">Configura la IP del servidor</strong>
+            </div>
+            <button class="copy-button" id="copy-address" type="button" disabled>
+              COPIAR IP <span aria-hidden="true">▣</span>
+            </button>
+          </div>
+          <p class="server-hint">Añade la dirección en Minecraft y únete al servidor.</p>
+          <a class="community-link" id="community-link" href="#comunidad">¿Tienes dudas? <span>Habla con la comunidad ↗</span></a>
+        </div>
+        <div class="join-decoration" aria-hidden="true">W</div>
+      </section>
+
+      <section class="community section-wrap" id="comunidad">
+        <div class="community-copy">
+          <div class="section-label"><span>03</span> SIGAMOS LA CONVERSACIÓN</div>
+          <h2>La comunidad<br />también <span class="text-accent">es tuya.</span></h2>
+          <p>Conecta con otros jugadores, comparte tus construcciones y entérate de lo que pasa en WafflesMP.</p>
+        </div>
+        <a class="community-card" id="discord-link" href="#unete">
+          <span class="discord-mark" aria-hidden="true">◉</span>
+          <span class="community-card-copy"><strong>Encuéntranos en Discord</strong><small>Charla, novedades y buena compañía</small></span>
+          <span class="community-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>waffles<span class="brand-light">mp</span></span>
+      </a>
+      <span class="footer-copy">HECHO CON <span>♡</span> Y UN POCO DE SIROPE.</span>
+      <a class="back-top" href="#inicio">VOLVER ARRIBA ↑</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
